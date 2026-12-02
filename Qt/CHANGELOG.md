@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/BlankAtom/hexplorer/compare/v0.3.0...v0.3.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* distinguish list content dragging from box selection ([5853f9f](https://github.com/BlankAtom/hexplorer/commit/5853f9f5ffc24ab43911c1180334930d17991738))
+* distinguish list content dragging from box selection ([bbe6aba](https://github.com/BlankAtom/hexplorer/commit/bbe6aba1a9390e66d6e1fa4261ca185da4345f6f))
+
 ## [0.3.0](https://github.com/BlankAtom/hexplorer/compare/v0.2.0...v0.3.0) (2026-11-11)
 
 
